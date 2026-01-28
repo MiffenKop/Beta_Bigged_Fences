@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/custom_fence_hand",
+  "textures": {
+    "texture": "minecraft:block/bamboo_fence"
+  }
+}
